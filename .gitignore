@@ -1,0 +1,20 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local MongoDB data directory (if created for local dev)
+.mongodb-data/

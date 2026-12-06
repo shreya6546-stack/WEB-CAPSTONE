@@ -1,0 +1,48 @@
+:root {
+  /* Core Brand & Editorial Palette */
+  --color-navy: #0f2537;
+  --color-navy-hover: #183650;
+  --color-navy-soft: #eef3f7;
+  --color-teal: #1f7a7a;
+  --color-teal-hover: #165f5f;
+  --color-teal-soft: #e6f2f1;
+
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --color-beige: #f0ebe3;
+  --color-beige-dark: #e2d9cb;
+  --color-border: #e4ddd2;
+  --color-border-strong: #cfc5b6;
+
+  --color-text: #1e242b;
+  --color-text-muted: #56616c;
+  --color-text-subtle: #7d8790;
+
+  /* Semantic Status Colors */
+  --color-success: #1f6e50;
+  --color-success-bg: #e8f5ef;
+  --color-warning: #996215;
+  --color-warning-bg: #fdf4e3;
+  --color-danger: #a33232;
+  --color-danger-bg: #fcecec;
+  --color-info: #1b527a;
+  --color-info-bg: #eaf2f8;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-sm: 0 2px 8px rgba(15, 37, 55, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 37, 55, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 37, 55, 0.12);
+
+  /* Layout */
+  --container-max: 1240px;
+  --navbar-height: 72px;
+  --transition: 0.2s ease;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tripora-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tripora Travel Planning & Booking Platform",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build"
+  }
+}
