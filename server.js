@@ -7,10 +7,10 @@ const __dirname = path.dirname(__filename);
 
 dotenv.config({ path: path.join(__dirname, '.env') });
 
-import connectDB from './config/db.js';
-import app from './app.js';
+import connectDB from './backend/config/db.js';
+import app from './backend/app.js';
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5001;
 
 const startServer = async () => {
   await connectDB();

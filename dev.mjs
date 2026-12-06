@@ -30,8 +30,8 @@ function startProcess(label, command) {
   return proc;
 }
 
-startProcess('server', 'npm --prefix server run dev');
-startProcess('client', 'npm --prefix client run dev');
+startProcess('server', 'node --watch server.js');
+startProcess('client', 'node ./node_modules/vite/bin/vite.js');
 
 const shutdown = () => {
   for (const child of children) {

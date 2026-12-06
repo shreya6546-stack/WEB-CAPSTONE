@@ -2,13 +2,12 @@
 node_modules/
 dist/
 build/
+.vercel/
 
 # Environment variables
 .env
 .env.local
 .env.*.local
-server/.env
-client/.env
 
 # Logs & OS files
 *.log
