@@ -15,6 +15,12 @@ const connectDB = async () => {
   if (!mongoUri) {
     throw new Error('MONGO_URI environment variable is not configured.');
   }
+  if (
+    process.env.VERCEL &&
+    /^mongodb(\+srv)?:\/\/(127\.0\.0\.1|localhost)(:|\/|$)/i.test(mongoUri)
+  ) {
+    throw new Error('Localhost MONGO_URI is not reachable from Vercel.');
+  }
 
   try {
     if (!cache.promise) {
